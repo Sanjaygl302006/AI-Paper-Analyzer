@@ -1,0 +1,17 @@
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# Python / Backend
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+paper_analyzer.db
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
